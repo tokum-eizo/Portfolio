@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="description" content="Creative developer portfolio" />
+    <title>YUUKI / Creative Developer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23171717'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='34' fill='%23c8ff00'%3EY%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <header class="header">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark">Y</span>
+        <span class="brand-name" data-ja="ユウキ" data-en="YUUKI">ユウキ</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#work" data-ja="作品" data-en="WORK">作品</a>
+        <a href="#about" data-ja="自己紹介" data-en="ABOUT">自己紹介</a>
+        <a href="#contact" data-ja="連絡" data-en="CONTACT">連絡</a>
+      </nav>
+
+      <button class="lang-switch" type="button" aria-label="Switch language">
+        <span class="lang-active">JP</span>
+        <span>/</span>
+        <span>EN</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-kicker reveal">
+          <span class="status-dot"></span>
+          <span data-ja="新しいプロジェクトを募集中" data-en="AVAILABLE FOR NEW PROJECTS">新しいプロジェクトを募集中</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title" aria-label="Designing digital experiences">
+          <span class="title-line reveal" data-ja="デジタル体験を" data-en="I DESIGN">
+            デジタル体験を
+          </span>
+          <span class="title-line title-outline reveal" data-ja="デザインする。" data-en="DIGITAL EXPERIENCES.">
+            デザインする。
+          </span>
+        </h1>
+
+        <div class="hero-bottom reveal">
+          <p data-ja="クリエイティブディレクター / デジタルデザイナー" data-en="CREATIVE DIRECTOR / DIGITAL DESIGNER">
+            クリエイティブディレクター / デジタルデザイナー
+          </p>
+          <a class="circle-link" href="#work" aria-label="View selected work">
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+              <circle cx="40" cy="40" r="38"></circle>
+              <path d="M40 24v32M28 44l12 12 12-12"></path>
+            </svg>
+          </a>
+          <p class="location" data-ja="東京、日本を拠点に活動" data-en="BASED IN TOKYO, JAPAN">
+            東京、日本を拠点に活動
+          </p>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>ART DIRECTION ✦ DIGITAL DESIGN ✦ BRAND EXPERIENCE ✦ </span>
+          <span>ART DIRECTION ✦ DIGITAL DESIGN ✦ BRAND EXPERIENCE ✦ </span>
+        </div>
+      </div>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-ja="01 — 選りすぐりの作品" data-en="01 — SELECTED WORK">01 — 選りすぐりの作品</p>
+          <h2 id="work-title" data-ja="制作実績" data-en="SELECTED PROJECTS">制作実績</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-large reveal" data-accent="#ff4d00">
+            <a href="#" class="project-link" aria-label="View Orbit project">
+              <div class="project-visual visual-one">
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+                <span class="visual-word">ORBIT</span>
+                <span class="project-number">01</span>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>ORBIT®</h3>
+                  <p data-ja="ブランドアイデンティティ / デジタル" data-en="Brand Identity / Digital">ブランドアイデンティティ / デジタル</p>
+                </div>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project reveal" data-accent="#5b45ff">
+            <a href="#" class="project-link" aria-label="View Mono project">
+              <div class="project-visual visual-two">
+                <span class="mono-m">M</span>
+                <span class="mono-text">MONO / 24</span>
+                <span class="project-number">02</span>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>MONO</h3>
+                  <p data-ja="エディトリアル / ウェブ" data-en="Editorial / Web">エディトリアル / ウェブ</p>
+                </div>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project reveal" data-accent="#c8ff00">
+            <a href="#" class="project-link" aria-label="View Field project">
+              <div class="project-visual visual-three">
+                <div class="sun"></div>
+                <div class="field-lines"></div>
+                <span class="field-copy">FIELD<br />NOTES</span>
+                <span class="project-number">03</span>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>FIELD NOTES</h3>
+                  <p data-ja="キャンペーン / モーション" data-en="Campaign / Motion">キャンペーン / モーション</p>
+                </div>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-sticker reveal" aria-hidden="true">Y / 25</div>
+        <div class="about-copy reveal">
+          <p class="eyebrow" data-ja="02 — 私について" data-en="02 — ABOUT">02 — 私について</p>
+          <h2 id="about-title">
+            <span data-ja="考えを形に。" data-en="Making ideas">考えを形に。</span><br />
+            <em data-ja="記憶に残る体験へ。" data-en="feel unforgettable.">記憶に残る体験へ。</em>
+          </h2>
+          <div class="about-details">
+            <p data-ja="ブランド、デジタル、空間を越境しながら、アイデンティティと人をつなぐ体験を設計しています。東京を拠点に、国内外のパートナーとコラボレーションしています。" data-en="I create experiences that connect identity and people across brand, digital, and physical spaces. Based in Tokyo, collaborating with partners worldwide.">
+              ブランド、デジタル、空間を越境しながら、アイデンティティと人をつなぐ体験を設計しています。東京を拠点に、国内外のパートナーとコラボレーションしています。
+            </p>
+            <dl>
+              <div><dt data-ja="専門領域" data-en="FOCUS">専門領域</dt><dd>Art Direction<br />Digital Design<br />Creative Coding</dd></div>
+              <div><dt data-ja="パートナー" data-en="COLLABORATIONS">パートナー</dt><dd>Independent<br />Selected Studios<br />Global Brands</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <p class="eyebrow reveal" data-ja="03 — お問い合わせ" data-en="03 — GET IN TOUCH">03 — お問い合わせ</p>
+        <a class="contact-link reveal" href="mailto:hello@example.com">
+          <span data-ja="一緒に何か作りましょう。" data-en="LET'S MAKE SOMETHING.">一緒に何か作りましょう。</span>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <div class="contact-footer reveal">
+          <a href="mailto:hello@example.com">HELLO@EXAMPLE.COM</a>
+          <div class="social-links">
+            <a href="#">INSTAGRAM</a>
+            <a href="#">LINKEDIN</a>
+            <a href="#">BEHANCE</a>
+          </div>
+          <p>© 2026 YUUKI</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
